@@ -15,6 +15,7 @@ const app = express()
 const allowedOrigins = [
   'http://localhost:5173',
   'http://localhost:3000',
+  'https://ecommerce-app-delta-orcin.vercel.app'
 ];
 
 // Connect to database
